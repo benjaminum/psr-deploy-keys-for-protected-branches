@@ -2,6 +2,10 @@
 
 <!-- version list -->
 
+## v1.0.0 (2026-05-06)
+
+- Initial Release
+
 ## v1.1.0 (2025-11-22)
 
 ### Features
